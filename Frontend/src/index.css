@@ -1,0 +1,82 @@
+*{
+padding:0;
+margin:0;
+box-sizing: border-box;
+color: white;
+}
+ 
+html, body, #root{
+height:100%;
+width:100%;
+background-color: black;
+padding: 1rem 3rem;
+}
+
+.notesContainer{
+  display: flex;
+  margin: 1rem 3rem;
+  gap:2rem;
+}
+
+.note{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap:0.5rem;
+  background-color: rgb(30, 30, 41);
+  padding: 0.5rem 1.5rem;
+  border-radius: 1rem;
+}
+
+.note button{
+  background-color: red;
+  padding: 0.2rem 0.4rem;
+  border:none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.note h1, .note p{
+  text-transform: capitalize;
+}
+
+.note button:active{
+  scale: 0.97;
+}
+
+form{
+  display: flex;
+  gap:3rem;
+  border:1px solid white;
+  padding:1rem 3rem;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  border-radius: 0.5rem;
+}
+
+form input{
+  color:rgb(255, 255, 255);
+  padding: 0.4rem 0.6rem;
+  outline: none;
+  background-color: transparent;
+  border:1px solid white;
+  border-radius: 0.3rem;
+  font-size: 1.1rem;
+}
+
+form button{
+  background-color: rgb(144, 231, 12);
+  padding: 0.4rem 1.4rem;
+  border:none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+form button:active{
+  scale: 0.98;
+}
